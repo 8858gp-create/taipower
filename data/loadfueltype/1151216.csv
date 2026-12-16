@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = [];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AH0DqKY0GX0G/KlBwoeVqGoAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMtsvI4DbITEAv0pO7AgEQgDtHLY3xq7MtE330JPQVOcSPzpfc3GPhPjJpdaJHxujgpvCXIU98Bh2q7Zr2SPoP4S5psZZ7S3N68akNMQ==",
+          "iv":"D54EKAGSXAAAAmuY",
+          "context":"NrMyvv5JA0gitU/WjZKF5Gi29aBP+76d377xy8MAFEk8DLkBgesV2fNv/hWGAUzrD3Aqp8b4owXQMZdH3mmLKQXIGYs97nEUgRDxuKJOhr1GrpbY3W564no6hgujc/9/zBiLFsQ8Ol6Fbu1ux9bnv01Un15YO7Xndf2b+Sf6q6zHZptx12N3CbbtJLymTdaEeAGQ2kU3tQgAzQB9apU4c2nUDukf2wKA/HJeb9ftDB56HqW0RGzBjYZbLofAUXt3Mi2xv+uAloGjW+CBS8pJd5zLKvvGaAF2lrxUFzmoOiSx2s2qElG/RCMHp1B1FnOVXa226iN9ubvArGnABjbaa5uOscMSG4flaVRPM7AnHZP4RFGzHeBVO4/E8j0DvL/2ai7Zg8s="
+};
+    </script>
+    <script src="https://01f588ec3343.43b92e2c.us-west-2.token.awswaf.com/01f588ec3343/5acb0a5c2f46/6654f5796cd0/challenge.js"></script>
+</head>
+<body>
+    <div id="challenge-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferrer();
+        AwsWafIntegration.checkForceRefresh().then((forceRefresh) => {
+            if (forceRefresh) {
+                AwsWafIntegration.forceRefreshToken().then(() => {
+                    window.location.reload(true);
+                });
+            } else {
+                AwsWafIntegration.getToken().then(() => {
+                    window.location.reload(true);
+                });
+            }
+        });
+    </script>
+    <noscript>
+        <h1>JavaScript is disabled</h1>
+        In order to continue, we need to verify that you're not a robot.
+        This requires JavaScript. Enable JavaScript and then reload the page.
+    </noscript>
+</body>
+</html>
